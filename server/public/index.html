@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Content Downloader - Загрузка контента по ключевым словам с оффлайн-поддержкой">
+    <title>Content Downloader</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>📥 Content Downloader</h1>
+                <p class="subtitle">Загрузка контента по ключевым словам с оффлайн-доступом</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Tab Navigation -->
+            <div class="tabs">
+                <button class="tab-button active" data-tab="search">
+                    <span class="icon">🔍</span> Поиск
+                </button>
+                <button class="tab-button" data-tab="downloads">
+                    <span class="icon">📥</span> Загрузки
+                </button>
+                <button class="tab-button" data-tab="library">
+                    <span class="icon">📚</span> Библиотека
+                </button>
+            </div>
+
+            <!-- Tab 1: Search -->
+            <section id="search" class="tab-content active">
+                <div class="search-container">
+                    <h2>🔍 Поиск контента</h2>
+                    <div class="search-form">
+                        <div class="input-group">
+                            <input 
+                                type="text" 
+                                id="keywordInput" 
+                                class="input-field" 
+                                placeholder="Введите ключевое слово (html, css, javascript, nodejs и т.д.)"
+                                autocomplete="off"
+                            >
+                            <button id="searchBtn" class="btn btn-primary">🔍 Поиск</button>
+                        </div>
+                        <div class="suggestions">
+                            <p class="suggestions-label">Популярные ключевые слова:</p>
+                            <div class="suggestion-tags">
+                                <button class="suggestion-tag" data-keyword="html">html</button>
+                                <button class="suggestion-tag" data-keyword="css">css</button>
+                                <button class="suggestion-tag" data-keyword="javascript">javascript</button>
+                                <button class="suggestion-tag" data-keyword="nodejs">nodejs</button>
+                                <button class="suggestion-tag" data-keyword="react">react</button>
+                                <button class="suggestion-tag" data-keyword="express">express</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Search Results -->
+                    <div id="searchResults" class="search-results hidden">
+                        <h3>📋 Результаты поиска</h3>
+                        <div id="urlList" class="url-list"></div>
+                    </div>
+
+                    <!-- Messages -->
+                    <div id="searchMessage" class="message hidden"></div>
+                </div>
+            </section>
+
+            <!-- Tab 2: Downloads -->
+            <section id="downloads" class="tab-content">
+                <div class="downloads-container">
+                    <h2>📥 Активные загрузки</h2>
+                    <div id="downloadsList" class="downloads-list">
+                        <p class="empty-message">Нет активных загрузок</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 3: Library -->
+            <section id="library" class="tab-content">
+                <div class="library-container">
+                    <h2>📚 Сохраненный контент</h2>
+                    <div class="library-controls">
+                        <button id="clearAllBtn" class="btn btn-danger">🗑️ Очистить все</button>
+                        <div class="storage-info">
+                            <div class="storage-bar">
+                                <div id="storageUsed" class="storage-used"></div>
+                            </div>
+                            <p id="storageText" class="storage-text">LocalStorage: 0 / 5120 KB</p>
+                        </div>
+                    </div>
+                    <div id="libraryList" class="library-list">
+                        <p class="empty-message">Контент не загружен</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Content Preview -->
+            <div id="previewModal" class="modal hidden">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3 id="previewTitle">Просмотр контента</h3>
+                        <button class="modal-close" id="closePreviewBtn">&times;</button>
+                    </div>
+                    <div id="previewBody" class="modal-body">
+                        <p>Загрузка...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Content Downloader | <a href="https://github.com/Nukuta31" target="_blank">GitHub</a></p>
+        </footer>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

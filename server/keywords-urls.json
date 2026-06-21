@@ -1,0 +1,52 @@
+{
+  "html": [
+    "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "https://www.w3schools.com/html/",
+    "https://html.spec.whatwg.org/"
+  ],
+  "css": [
+    "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "https://www.w3schools.com/css/",
+    "https://www.css-tricks.com/"
+  ],
+  "javascript": [
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "https://www.w3schools.com/js/",
+    "https://javascript.info/"
+  ],
+  "nodejs": [
+    "https://nodejs.org/en/docs/",
+    "https://www.w3schools.com/nodejs/",
+    "https://nodejs.dev/"
+  ],
+  "react": [
+    "https://react.dev/",
+    "https://www.w3schools.com/react/",
+    "https://github.com/facebook/react"
+  ],
+  "express": [
+    "https://expressjs.com/",
+    "https://www.w3schools.com/nodejs/nodejs_express.asp",
+    "https://github.com/expressjs/express"
+  ],
+  "mongodb": [
+    "https://docs.mongodb.com/",
+    "https://www.w3schools.com/nodejs/nodejs_mongodb.asp",
+    "https://github.com/mongodb/mongo"
+  ],
+  "git": [
+    "https://git-scm.com/doc",
+    "https://www.w3schools.com/git/",
+    "https://github.com/git/git"
+  ],
+  "docker": [
+    "https://docs.docker.com/",
+    "https://www.w3schools.com/docker/",
+    "https://github.com/moby/moby"
+  ],
+  "webpack": [
+    "https://webpack.js.org/",
+    "https://www.w3schools.com/whatis/whatis_webpack.asp",
+    "https://github.com/webpack/webpack"
+  ]
+}
